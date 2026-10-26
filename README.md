@@ -1,6 +1,9 @@
 # Civ VI Mac Updater CLI
 CLI for multiplayer Civ 6 games. Updates the version number on Macs to match Windows game versions. This fixes the version mismatch with host error.
 
+> [!WARNING]
+> **This tool is no longer needed.** The Civ VI upstream has patched the version mismatch bug, so Mac and Windows players can play multiplayer together without modifying any game files. This repository is kept for reference only and is no longer maintained.
+
 ## Error Example
 ![error example](./docs/images/example_error.png)
 
